@@ -103,3 +103,7 @@ InitTestScene*.unity*
 *.csproj
 *.sln
 *.suo
+
+# Third-party models
+/hmdApp/[Aa]ssets/2_Models/
+/hmdApp/[Aa]ssets/2_Models.meta
